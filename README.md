@@ -66,3 +66,4 @@ Create 30 PDF files with 50 pages of French text each (150 DPI, QR codes) in the
 ```bash
 ocrtestdata -b 30 -p 50 -l fr_FR --dpi 150 --qr "SEPARATOR" -t 10 -r 1200 -o ./out
 ```
+See https://github.com/digidigital/ocrtestdata/tree/main/loadtesting_example for a scripted example that is a bit more complex.
